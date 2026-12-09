@@ -55,7 +55,7 @@ Identity, trust, cryptographic agility, and AI containment control plane focused
 ### **CHRONOS: Distributed RL & Dynamic Policy Engine**
 Distributed reinforcement learning and temporal execution engine. Deploys PySpark feature extraction, Kafka streaming, and policy optimization to govern state-space boundaries, telemetry drift, and low-latency automated retraining with Rico Gate failover.
 
-*Status: Public framework · White Paper released · [Open-Source Repository](https://www.github.com/BArianlou/chronos-rl-liquidity).*
+*Status: Public framework · [White Paper Released](https://www.github.com/BArianlou/chronos-rl-liquidity#readme) · [Open-Source Repository](https://www.github.com/BArianlou/chronos-rl-liquidity).*
 
 ### **SYPHER: Post-Quantum Cryptographic Framework & Native Memory Bridge**
 Post-quantum cryptographic framework fusing Hybrid Key Encapsulation (Kyber-1024 / AES-256-GCM) with zero-allocation, cache-aligned C++ memory safety bridges and Java Spring Boot JNI microservices for deterministic enterprise security guardrails.
