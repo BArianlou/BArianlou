@@ -37,6 +37,34 @@ Post-quantum cryptographic framework fusing Hybrid Key Encapsulation (Kyber-1024
 **Status:** Public framework · [White Paper released](https://www.linkedin.com/pulse/sypher-modular-architecture-quantum-resistant-bijan-arianlou-uumdc) · [Open-Source Repository](https://github.com/BArianlou/sypher-pqc-framework).
 
 ---
+## Enterprise AI Governance, Execution & Security Control Planes
+
+### **TALOS: Unified Data Governance, Security-Trimmed RAG & Multi-Cloud Platform**
+Headless governance kernel and medallion data platform ensuring internal applications, partner integrations, and autonomous AI agents operate under a single set of security, privacy, and compliance policies.
+* **Unified API & Policy Parity:** Exposes REST, legacy XML, and Dual-MCP tool-invocation endpoints behind an OAuth 2.0 protected backend on a Delta Lake medallion pipeline with versioned policy lifecycles (`draft`, `review`, `approved`) and immutable audit logs.
+* **Pre-Retrieval Security-Trimmed Vector RAG:** Enforces user and agent permissions prior to vector similarity search so unauthorized records never enter LLM context, paired with a three-hop Enterprise Digital Twin dependency graph for downstream impact analysis.
+* **Multi-Cloud Single-Image Portability:** Packages as a unified container deploying consistently across AWS, Azure, and Google Cloud using native IAM, storage, and secrets management, verified by 114 automated boundary assertions.
+
+*Status: Proprietary Architecture · White Paper Published on LinkedIn · Verification Suite Passed (114/114 Assertions).*
+
+---
+
+### **ARGUS: Enterprise AI Execution, Reliability & FinOps Runtime**
+Production execution backend and seven-module control plane engineered to move multi-step AI agents safely from prototype into live enterprise operations without crashes, runaway token costs, or data leaks.
+* **Durable Saga Orchestration & MCP Bridge:** Governs multi-step agent workflows through a frozen lifecycle state machine with automatic checkpoint rollback on tool failure, human-in-the-loop (HITL) approval gates, and Kafka/CDC streaming feature parity.
+* **Five-Stage Ingress Gateway & PII Vault:** Protects service boundaries and operational budgets via reversible PII masking, hard FinOps spending circuit breakers, and tenant-isolated semantic response caching.
+* **W3C OpenTelemetry EvalOps & Chaos SRE:** Instruments end-to-end trace telemetry, drift analytics, and automated failure-recovery drills across Docker, Kubernetes, Terraform, and GitHub Actions CI/CD, backed by an HTML5 Executive Cockpit.
+
+*Status: Proprietary Architecture · White Paper Published on LinkedIn · Verification Suite Passed (137/137 Assertions).*
+
+---
+
+### **SYPHER X: Post-Quantum Cryptographic Trust & Runtime AI Containment Platform**
+Seven-module enterprise security extension built upon the open-source SYPHER cryptographic core to defend distributed infrastructure and autonomous agent fleets against post-quantum and runtime velocity threats.
+* **Cryptographic Trust Core & CBOM Digital Twin:** Enforces hybrid classical and NIST post-quantum algorithms (`ML-KEM`, `ML-DSA`, `SLH-DSA`) alongside a live Cryptographic Bill of Materials (CBOM) dependency graph across multi-cloud environments.
+* **Secure MCP Model Shield & Velocity Sentinel:** Inspects agent tool calls at runtime, detects anomalous execution velocity, and triggers an autonomous kill-switch and multi-cloud IaC containment across Azure, AWS, and GCP.
+
+*Status: Proprietary Architecture (Private Release) · Verification Suite Passed (195/195 Stress Tests).*
 
 ## Live-Tested Proprietary Production Engines (Private Deployment)
 
